@@ -1,5 +1,7 @@
 # Retenza
 
+[Explore the live prototype ↗](https://sakshi-thombre.github.io/retenza/)
+
 Retenza is a customer retention and revenue intelligence prototype. This interactive demo explores customer churn scores, model explanations, score-weighted monthly charges, suggested retention actions, and intervention outcomes.
 
 ## Try it
